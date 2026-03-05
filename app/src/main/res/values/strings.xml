@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TrucoScoreBoard</string>
+    <string name="title">Truco Score Board</string>
+    <string name="status_initial"> </string>
+    <string name="team_a">Team A</string>
+    <string name="team_b">Team B</string>
+    <string name="score_initial">0</string>
+    <string name="plus_1">+1</string>
+    <string name="plus_3">+3</string>
+    <string name="reset">Reset Match</string>
+    <string name="hand_of_11">Hand of 11: %1$s</string>
+    <string name="winner">Winner: %1$s!</string>
+</resources>
